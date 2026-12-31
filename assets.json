@@ -1,0 +1,662 @@
+[
+ {
+  "file": "joseon-underworld/characters/ox-head-guard.png",
+  "name": "ox-head-guard",
+  "pack": "joseon-underworld",
+  "group": "characters",
+  "en": "Ox-headed gatekeeper of the underworld, with trident",
+  "ko": "우두나찰",
+  "width": 160,
+  "height": 208
+ },
+ {
+  "file": "joseon-underworld/characters/horse-face-guard.png",
+  "name": "horse-face-guard",
+  "pack": "joseon-underworld",
+  "group": "characters",
+  "en": "Horse-faced gatekeeper of the underworld, with spear",
+  "ko": "마두나찰",
+  "width": 70,
+  "height": 120
+ },
+ {
+  "file": "joseon-underworld/characters/dokkaebi.png",
+  "name": "dokkaebi",
+  "pack": "joseon-underworld",
+  "group": "characters",
+  "en": "Dokkaebi, the Korean goblin, with a spiked club",
+  "ko": "도깨비",
+  "width": 84,
+  "height": 112
+ },
+ {
+  "file": "joseon-underworld/characters/nine-tailed-fox.png",
+  "name": "nine-tailed-fox",
+  "pack": "joseon-underworld",
+  "group": "characters",
+  "en": "Gumiho, the nine-tailed fox",
+  "ko": "구미호",
+  "width": 72,
+  "height": 88
+ },
+ {
+  "file": "joseon-underworld/characters/maiden-ghost.png",
+  "name": "maiden-ghost",
+  "pack": "joseon-underworld",
+  "group": "characters",
+  "en": "Maiden ghost in white mourning clothes",
+  "ko": "처녀 귀신",
+  "width": 52,
+  "height": 108
+ },
+ {
+  "file": "joseon-underworld/characters/stone-brute.png",
+  "name": "stone-brute",
+  "pack": "joseon-underworld",
+  "group": "characters",
+  "en": "Stone giant",
+  "ko": "돌덩이 괴물",
+  "width": 86,
+  "height": 96
+ },
+ {
+  "file": "joseon-underworld/characters/wisp.png",
+  "name": "wisp",
+  "pack": "joseon-underworld",
+  "group": "characters",
+  "en": "Small drifting spirit",
+  "ko": "떠도는 넋",
+  "width": 31,
+  "height": 60
+ },
+ {
+  "file": "joseon-underworld/characters/reaper.png",
+  "name": "reaper",
+  "pack": "joseon-underworld",
+  "group": "characters",
+  "en": "Joseon grim reaper in a black gat hat (light blue outline)",
+  "ko": "저승차사",
+  "width": 55,
+  "height": 108
+ },
+ {
+  "file": "joseon-underworld/props/hongsalmun-gate.png",
+  "name": "hongsalmun-gate",
+  "pack": "joseon-underworld",
+  "group": "props",
+  "en": "Hongsalmun, the red-arrow shrine gate",
+  "ko": "홍살문",
+  "width": 162,
+  "height": 168
+ },
+ {
+  "file": "joseon-underworld/props/jangseung.png",
+  "name": "jangseung",
+  "pack": "joseon-underworld",
+  "group": "props",
+  "en": "Jangseung, a carved village guardian post",
+  "ko": "장승",
+  "width": 60,
+  "height": 120
+ },
+ {
+  "file": "joseon-underworld/props/stone-pagoda.png",
+  "name": "stone-pagoda",
+  "pack": "joseon-underworld",
+  "group": "props",
+  "en": "Stone pagoda",
+  "ko": "석탑",
+  "width": 74,
+  "height": 104
+ },
+ {
+  "file": "joseon-underworld/props/sealed-grave.png",
+  "name": "sealed-grave",
+  "pack": "joseon-underworld",
+  "group": "props",
+  "en": "Gravestone sealed with paper talismans",
+  "ko": "부적 붙은 무덤돌",
+  "width": 58,
+  "height": 80
+ },
+ {
+  "file": "joseon-underworld/props/cheongsa-lantern.png",
+  "name": "cheongsa-lantern",
+  "pack": "joseon-underworld",
+  "group": "props",
+  "en": "Red and blue silk lantern",
+  "ko": "청사초롱",
+  "width": 40,
+  "height": 60
+ },
+ {
+  "file": "joseon-underworld/props/brazier.png",
+  "name": "brazier",
+  "pack": "joseon-underworld",
+  "group": "props",
+  "en": "Lit brazier",
+  "ko": "화로",
+  "width": 53,
+  "height": 72
+ },
+ {
+  "file": "joseon-underworld/props/candles.png",
+  "name": "candles",
+  "pack": "joseon-underworld",
+  "group": "props",
+  "en": "Candles",
+  "ko": "촛불",
+  "width": 34,
+  "height": 48
+ },
+ {
+  "file": "joseon-underworld/props/skull-and-bones.png",
+  "name": "skull-and-bones",
+  "pack": "joseon-underworld",
+  "group": "props",
+  "en": "Skull and bones",
+  "ko": "해골",
+  "width": 53,
+  "height": 36
+ },
+ {
+  "file": "joseon-underworld/items/dagger.png",
+  "name": "dagger",
+  "pack": "joseon-underworld",
+  "group": "items",
+  "en": "Bisu, a short dagger with a tassel",
+  "ko": "비수",
+  "width": 69,
+  "height": 96
+ },
+ {
+  "file": "joseon-underworld/items/spiked-club.png",
+  "name": "spiked-club",
+  "pack": "joseon-underworld",
+  "group": "items",
+  "en": "Dokkaebi club",
+  "ko": "도깨비 방망이",
+  "width": 69,
+  "height": 96
+ },
+ {
+  "file": "joseon-underworld/items/dopo-robe.png",
+  "name": "dopo-robe",
+  "pack": "joseon-underworld",
+  "group": "items",
+  "en": "Dopo, a scholar's robe",
+  "ko": "도포",
+  "width": 77,
+  "height": 96
+ },
+ {
+  "file": "joseon-underworld/items/gat-hat.png",
+  "name": "gat-hat",
+  "pack": "joseon-underworld",
+  "group": "items",
+  "en": "Gat, a horsehair hat with a bead string",
+  "ko": "갓",
+  "width": 75,
+  "height": 96
+ },
+ {
+  "file": "joseon-underworld/items/hwando-sword.png",
+  "name": "hwando-sword",
+  "pack": "joseon-underworld",
+  "group": "items",
+  "en": "Hwando, a curved sword with scabbard",
+  "ko": "환도",
+  "width": 70,
+  "height": 96
+ },
+ {
+  "file": "joseon-underworld/items/norigae.png",
+  "name": "norigae",
+  "pack": "joseon-underworld",
+  "group": "items",
+  "en": "Norigae, a jade pendant with a tassel",
+  "ko": "노리개",
+  "width": 47,
+  "height": 96
+ },
+ {
+  "file": "joseon-underworld/items/gourd-potion.png",
+  "name": "gourd-potion",
+  "pack": "joseon-underworld",
+  "group": "items",
+  "en": "Red gourd bottle",
+  "ko": "호리병",
+  "width": 71,
+  "height": 96
+ },
+ {
+  "file": "joseon-underworld/items/straw-shoes.png",
+  "name": "straw-shoes",
+  "pack": "joseon-underworld",
+  "group": "items",
+  "en": "Jipsin, woven straw shoes",
+  "ko": "짚신",
+  "width": 95,
+  "height": 96
+ },
+ {
+  "file": "joseon-underworld/items/talisman.png",
+  "name": "talisman",
+  "pack": "joseon-underworld",
+  "group": "items",
+  "en": "Bujeok, a paper talisman (the marks are not real writing)",
+  "ko": "부적",
+  "width": 71,
+  "height": 96
+ },
+ {
+  "file": "joseon-underworld/items/woldo-glaive.png",
+  "name": "woldo-glaive",
+  "pack": "joseon-underworld",
+  "group": "items",
+  "en": "Woldo, a crescent-blade glaive",
+  "ko": "월도",
+  "width": 71,
+  "height": 96
+ },
+ {
+  "file": "dice-kingdom/characters/piggy-king-smug.png",
+  "name": "piggy-king-smug",
+  "pack": "dice-kingdom",
+  "group": "characters",
+  "en": "Golden piggy bank king, smug",
+  "ko": "금돼지 왕, 거만",
+  "width": 344,
+  "height": 520
+ },
+ {
+  "file": "dice-kingdom/characters/piggy-king-shocked.png",
+  "name": "piggy-king-shocked",
+  "pack": "dice-kingdom",
+  "group": "characters",
+  "en": "The same king, shocked",
+  "ko": "금돼지 왕, 놀람",
+  "width": 391,
+  "height": 520
+ },
+ {
+  "file": "dice-kingdom/characters/piggy-king-cracked.png",
+  "name": "piggy-king-cracked",
+  "pack": "dice-kingdom",
+  "group": "characters",
+  "en": "The same king, cracked and crying",
+  "ko": "금돼지 왕, 금 가서 욺",
+  "width": 335,
+  "height": 520
+ },
+ {
+  "file": "dice-kingdom/characters/goblin-thief.png",
+  "name": "goblin-thief",
+  "pack": "dice-kingdom",
+  "group": "characters",
+  "en": "Goblin with a sack",
+  "ko": "자루 멘 고블린",
+  "width": 251,
+  "height": 260
+ },
+ {
+  "file": "dice-kingdom/characters/red-ogre.png",
+  "name": "red-ogre",
+  "pack": "dice-kingdom",
+  "group": "characters",
+  "en": "Red ogre with a club",
+  "ko": "몽둥이 든 붉은 괴물",
+  "width": 316,
+  "height": 320
+ },
+ {
+  "file": "dice-kingdom/characters/skeleton-warrior.png",
+  "name": "skeleton-warrior",
+  "pack": "dice-kingdom",
+  "group": "characters",
+  "en": "Skeleton with a rusty sword",
+  "ko": "해골 전사",
+  "width": 336,
+  "height": 340
+ },
+ {
+  "file": "dice-kingdom/characters/angry-slime.png",
+  "name": "angry-slime",
+  "pack": "dice-kingdom",
+  "group": "characters",
+  "en": "Angry slime",
+  "ko": "화난 젤리",
+  "width": 327,
+  "height": 300
+ },
+ {
+  "file": "dice-kingdom/board/knight-pawn.png",
+  "name": "knight-pawn",
+  "pack": "dice-kingdom",
+  "group": "board",
+  "en": "Little knight on a blue base",
+  "ko": "파란 기사 말",
+  "width": 162,
+  "height": 260
+ },
+ {
+  "file": "dice-kingdom/board/piggy-pawn.png",
+  "name": "piggy-pawn",
+  "pack": "dice-kingdom",
+  "group": "board",
+  "en": "Crowned piggy on a red base",
+  "ko": "금돼지 말",
+  "width": 164,
+  "height": 260
+ },
+ {
+  "file": "dice-kingdom/board/heart-pawn.png",
+  "name": "heart-pawn",
+  "pack": "dice-kingdom",
+  "group": "board",
+  "en": "Heart on a red base",
+  "ko": "하트 말",
+  "width": 152,
+  "height": 170
+ },
+ {
+  "file": "dice-kingdom/board/cannon-house-1.png",
+  "name": "cannon-house-1",
+  "pack": "dice-kingdom",
+  "group": "board",
+  "en": "House with one cannon",
+  "ko": "대포 집 1",
+  "width": 327,
+  "height": 300
+ },
+ {
+  "file": "dice-kingdom/board/cannon-house-2.png",
+  "name": "cannon-house-2",
+  "pack": "dice-kingdom",
+  "group": "board",
+  "en": "Bigger house with two cannons",
+  "ko": "대포 집 2",
+  "width": 308,
+  "height": 300
+ },
+ {
+  "file": "dice-kingdom/board/cannon-castle.png",
+  "name": "cannon-castle",
+  "pack": "dice-kingdom",
+  "group": "board",
+  "en": "Castle with three cannons",
+  "ko": "대포 성",
+  "width": 295,
+  "height": 340
+ },
+ {
+  "file": "dice-kingdom/board/spike-trap-1.png",
+  "name": "spike-trap-1",
+  "pack": "dice-kingdom",
+  "group": "board",
+  "en": "Spikes with a skull flag",
+  "ko": "가시 함정 1",
+  "width": 269,
+  "height": 260
+ },
+ {
+  "file": "dice-kingdom/board/spike-trap-2.png",
+  "name": "spike-trap-2",
+  "pack": "dice-kingdom",
+  "group": "board",
+  "en": "Taller spikes with vines",
+  "ko": "가시 함정 2",
+  "width": 246,
+  "height": 320
+ },
+ {
+  "file": "dice-kingdom/board/empty-plot.png",
+  "name": "empty-plot",
+  "pack": "dice-kingdom",
+  "group": "board",
+  "en": "Empty fenced plot",
+  "ko": "빈 터",
+  "width": 302,
+  "height": 240
+ },
+ {
+  "file": "dice-kingdom/board/castle-wall.png",
+  "name": "castle-wall",
+  "pack": "dice-kingdom",
+  "group": "board",
+  "en": "Castle wall piece",
+  "ko": "성벽",
+  "width": 254,
+  "height": 240
+ },
+ {
+  "file": "dice-kingdom/items/star-coin.png",
+  "name": "star-coin",
+  "pack": "dice-kingdom",
+  "group": "items",
+  "en": "Gold coin with a star",
+  "ko": "별 동전",
+  "width": 161,
+  "height": 160
+ },
+ {
+  "file": "dice-kingdom/items/golden-key.png",
+  "name": "golden-key",
+  "pack": "dice-kingdom",
+  "group": "items",
+  "en": "Golden key",
+  "ko": "황금 열쇠",
+  "width": 196,
+  "height": 200
+ },
+ {
+  "file": "dice-kingdom/items/cannonball.png",
+  "name": "cannonball",
+  "pack": "dice-kingdom",
+  "group": "items",
+  "en": "Flying cannonball",
+  "ko": "날아가는 포탄",
+  "width": 164,
+  "height": 120
+ },
+ {
+  "file": "dice-kingdom/items/explosion.png",
+  "name": "explosion",
+  "pack": "dice-kingdom",
+  "group": "items",
+  "en": "Cartoon explosion",
+  "ko": "폭발",
+  "width": 306,
+  "height": 300
+ },
+ {
+  "file": "dice-kingdom/items/rainbow-pouch.png",
+  "name": "rainbow-pouch",
+  "pack": "dice-kingdom",
+  "group": "items",
+  "en": "Rainbow pouch",
+  "ko": "무지개 주머니",
+  "width": 175,
+  "height": 200
+ },
+ {
+  "file": "dice-kingdom/items/four-leaf-clover.png",
+  "name": "four-leaf-clover",
+  "pack": "dice-kingdom",
+  "group": "items",
+  "en": "Four-leaf clover",
+  "ko": "네잎클로버",
+  "width": 170,
+  "height": 200
+ },
+ {
+  "file": "dice-kingdom/items/boxing-gloves.png",
+  "name": "boxing-gloves",
+  "pack": "dice-kingdom",
+  "group": "items",
+  "en": "Tied pair of boxing gloves",
+  "ko": "권투 장갑",
+  "width": 277,
+  "height": 200
+ },
+ {
+  "file": "dice-kingdom/items/wooden-mallet.png",
+  "name": "wooden-mallet",
+  "pack": "dice-kingdom",
+  "group": "items",
+  "en": "Wooden mallet",
+  "ko": "나무 망치",
+  "width": 172,
+  "height": 200
+ },
+ {
+  "file": "dice-kingdom/items/hourglass.png",
+  "name": "hourglass",
+  "pack": "dice-kingdom",
+  "group": "items",
+  "en": "Hourglass",
+  "ko": "모래시계",
+  "width": 125,
+  "height": 200
+ },
+ {
+  "file": "dice-kingdom/items/ladder.png",
+  "name": "ladder",
+  "pack": "dice-kingdom",
+  "group": "items",
+  "en": "Ladder",
+  "ko": "사다리",
+  "width": 138,
+  "height": 200
+ },
+ {
+  "file": "dice-kingdom/items/magnifier.png",
+  "name": "magnifier",
+  "pack": "dice-kingdom",
+  "group": "items",
+  "en": "Magnifying glass",
+  "ko": "돋보기",
+  "width": 174,
+  "height": 200
+ },
+ {
+  "file": "dice-kingdom/items/round-shield.png",
+  "name": "round-shield",
+  "pack": "dice-kingdom",
+  "group": "items",
+  "en": "Round wooden shield",
+  "ko": "둥근 방패",
+  "width": 200,
+  "height": 200
+ },
+ {
+  "file": "dice-kingdom/items/golden-die.png",
+  "name": "golden-die",
+  "pack": "dice-kingdom",
+  "group": "items",
+  "en": "Golden die",
+  "ko": "황금 주사위",
+  "width": 180,
+  "height": 200
+ },
+ {
+  "file": "dice-kingdom/items/stepping-stones.png",
+  "name": "stepping-stones",
+  "pack": "dice-kingdom",
+  "group": "items",
+  "en": "Stepping stones in water",
+  "ko": "징검다리",
+  "width": 358,
+  "height": 200
+ },
+ {
+  "file": "dice-kingdom/backgrounds/forest-road.jpg",
+  "name": "forest-road",
+  "pack": "dice-kingdom",
+  "group": "backgrounds",
+  "en": "Top-down forest road, portrait",
+  "ko": "숲길",
+  "width": 720,
+  "height": 1187
+ },
+ {
+  "file": "dice-kingdom/backgrounds/stone-arena.jpg",
+  "name": "stone-arena",
+  "pack": "dice-kingdom",
+  "group": "backgrounds",
+  "en": "Torch-lit stone arena, portrait",
+  "ko": "돌 경기장",
+  "width": 720,
+  "height": 1200
+ },
+ {
+  "file": "joseon-underworld/hit-flash/ox-head-guard-white.png",
+  "name": "ox-head-guard-white",
+  "pack": "joseon-underworld",
+  "group": "hit-flash",
+  "en": "White silhouette of ox-head-guard to flash when it is hit",
+  "ko": "우두나찰 흰 그림자",
+  "width": 160,
+  "height": 208
+ },
+ {
+  "file": "joseon-underworld/hit-flash/horse-face-guard-white.png",
+  "name": "horse-face-guard-white",
+  "pack": "joseon-underworld",
+  "group": "hit-flash",
+  "en": "White silhouette of horse-face-guard to flash when it is hit",
+  "ko": "마두나찰 흰 그림자",
+  "width": 70,
+  "height": 120
+ },
+ {
+  "file": "joseon-underworld/hit-flash/dokkaebi-white.png",
+  "name": "dokkaebi-white",
+  "pack": "joseon-underworld",
+  "group": "hit-flash",
+  "en": "White silhouette of dokkaebi to flash when it is hit",
+  "ko": "도깨비 흰 그림자",
+  "width": 84,
+  "height": 112
+ },
+ {
+  "file": "joseon-underworld/hit-flash/nine-tailed-fox-white.png",
+  "name": "nine-tailed-fox-white",
+  "pack": "joseon-underworld",
+  "group": "hit-flash",
+  "en": "White silhouette of nine-tailed-fox to flash when it is hit",
+  "ko": "구미호 흰 그림자",
+  "width": 72,
+  "height": 88
+ },
+ {
+  "file": "joseon-underworld/hit-flash/maiden-ghost-white.png",
+  "name": "maiden-ghost-white",
+  "pack": "joseon-underworld",
+  "group": "hit-flash",
+  "en": "White silhouette of maiden-ghost to flash when it is hit",
+  "ko": "처녀 귀신 흰 그림자",
+  "width": 52,
+  "height": 108
+ },
+ {
+  "file": "joseon-underworld/hit-flash/stone-brute-white.png",
+  "name": "stone-brute-white",
+  "pack": "joseon-underworld",
+  "group": "hit-flash",
+  "en": "White silhouette of stone-brute to flash when it is hit",
+  "ko": "돌덩이 괴물 흰 그림자",
+  "width": 86,
+  "height": 96
+ },
+ {
+  "file": "joseon-underworld/hit-flash/wisp-white.png",
+  "name": "wisp-white",
+  "pack": "joseon-underworld",
+  "group": "hit-flash",
+  "en": "White silhouette of wisp to flash when it is hit",
+  "ko": "떠도는 넋 흰 그림자",
+  "width": 31,
+  "height": 60
+ }
+]
